@@ -1,7 +1,7 @@
 ## MapReduce
 Trabalho desenvolvido na atividade aberta da disciplina. 
 
-##### Faça o download dos arquivos para análise. 
+##### Faça o download dos arquivos para análise - [Arquivo](https://github.com/franciscomoura/pos-graduacao/blob/master/07-arquitetura-de-dados-SGBD-NoSQL/atividade-aberta/Trab2.3.zip). 
 ##### Cada arquivo nesse diretório possui a seguinte estrutura: 
 
 `journals/cl/SantoNR90:::Michele Di Santo::Libero Nigro::Wilma Russo:::Programmer-Defined Control Abstractions in Modula-2.` 
