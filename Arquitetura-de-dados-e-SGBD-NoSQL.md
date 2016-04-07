@@ -1,4 +1,4 @@
-## Mappe / Reduce
+## MapReduce
 Trabalho desenvolvido na atividade aberta da disciplina. 
 
 ##### Faça o download dos arquivos para análise. 
@@ -29,3 +29,13 @@ Observe os seguintes itens:
 quais são as duas palavras que mais acontecem para os seguintes autores: 
 * `“Grzegorz Rozenberg”`; 
 * `“Philip S. Yu”`?
+
+##### Desenvolvimento
+1. É utilizada a implementação Python do framework de computação distribuída MapReduce mincemeat para a execução do programa map/reduce em paralelo.
+
+##### Créditos
+1. Este trabalho foi desenvolvido baseado na publicação do Dr. Gautam Shroff, em página web, disponível em [- web page lai18- ](http://www.lai18.com/content/1673980.html), acessado em 07 de abril de 2016.
+
+1. Implentação Python do framework de computação distribuída MapReduce, disponível no github, acessada em 07 de abril de 2016 - [mincemeat](https://github.com/michaelfairley/mincemeatpy)
+
+1. Implementação Python de stop words disponível em [stopwords.py](http://spark-public.s3.amazonaws.com/bigdata/Assignment%20Data/stopwords.py), acessado em 01 de abril de 2016.
